@@ -1,0 +1,1 @@
+103rct6_w5500_tcp_client\startup_stm32f103xe.o: startup_stm32f103xe.s

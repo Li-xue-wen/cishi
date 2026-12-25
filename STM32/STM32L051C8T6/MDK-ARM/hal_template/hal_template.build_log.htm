@@ -1,0 +1,90 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¶ÃVision V5.14.1
+Copyright (C) 2015 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: a ¿Ó—©Œƒ, a, LIC=LSNXV-PNIW7-WFLI7-ERZT5-NW0Z6-WY2QF
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Standard  Version: 5.24.1
+Toolchain Path:  D:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.24.1
+Dialog DLL:      DARMCM1.DLL V1.18.0.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.1.0
+Dialog DLL:      TARMCM1.DLL V1.13.0.0
+ 
+<h2>Project:</h2>
+E:\LuatOS-master\STM32\STM32L051C8T6\MDK-ARM\hal_template.uvprojx
+Project File Date:  07/17/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Build target 'hal_template'
+assembling startup_stm32l051xx.s...
+compiling main.c...
+../Inc/usart.h(10): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Src/main.c: 1 warning, 0 errors
+compiling stm32l0xx_it.c...
+compiling stm32l0xx_hal_msp.c...
+../Inc/usart.h(10): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Src/stm32l0xx_hal_msp.c: 1 warning, 0 errors
+compiling usart.c...
+../Inc/usart.h(10): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Src\usart.c(43): warning:  #223-D: function "Error_Handler" declared implicitly
+          Error_Handler();
+..\Src\usart.c(45): warning:  #1-D: last line of file ends without a newline
+  }
+..\Src\usart.c: 3 warnings, 0 errors
+compiling stm32l0xx_hal_tim.c...
+compiling stm32l0xx_hal_tim_ex.c...
+compiling stm32l0xx_hal.c...
+compiling stm32l0xx_hal_i2c.c...
+compiling stm32l0xx_hal_i2c_ex.c...
+compiling stm32l0xx_hal_rcc.c...
+compiling stm32l0xx_hal_rcc_ex.c...
+compiling stm32l0xx_hal_flash_ramfunc.c...
+compiling stm32l0xx_hal_flash.c...
+compiling stm32l0xx_hal_flash_ex.c...
+compiling stm32l0xx_hal_gpio.c...
+compiling stm32l0xx_hal_dma.c...
+compiling stm32l0xx_hal_pwr.c...
+compiling stm32l0xx_hal_pwr_ex.c...
+compiling stm32l0xx_hal_cortex.c...
+compiling stm32l0xx_hal_uart.c...
+compiling system_stm32l0xx.c...
+linking...
+hal_template\hal_template.axf: Error: L6218E: Undefined symbol HAL_UARTEx_WakeupCallback (referred from stm32l0xx_hal_uart.o).
+Not enough information to list image symbols.
+Finished: 1 information, 0 warning and 1 error messages.
+"hal_template\hal_template.axf" - 1 Error(s), 5 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.0.1.pack
+                ARM::CMSIS:CORE:5.0.1
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.1
+
+<h2>Collection of Component include folders:</h2>
+  E:\LuatOS-master\STM32\STM32L051C8T6\MDK-ARM\RTE
+  D:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include
+  D:\keil5\ARM\PACK\Keil\STM32L0xx_DFP\1.6.0\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.1
+Target not created.
+</pre>
+</body>
+</html>

@@ -1,0 +1,12 @@
+103rct6_w5500_tcp_client\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+103rct6_w5500_tcp_client\list.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+103rct6_w5500_tcp_client\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+103rct6_w5500_tcp_client\list.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+103rct6_w5500_tcp_client\list.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+103rct6_w5500_tcp_client\list.o: ../Core/Inc/FreeRTOSConfig.h
+103rct6_w5500_tcp_client\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+103rct6_w5500_tcp_client\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+103rct6_w5500_tcp_client\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+103rct6_w5500_tcp_client\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+103rct6_w5500_tcp_client\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+103rct6_w5500_tcp_client\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

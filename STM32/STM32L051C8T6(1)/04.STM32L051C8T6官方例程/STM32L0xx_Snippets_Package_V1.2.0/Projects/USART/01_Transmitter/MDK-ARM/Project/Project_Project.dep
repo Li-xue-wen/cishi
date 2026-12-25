@@ -1,0 +1,18 @@
+Dependencies for Project 'Project', Target 'Project': (DO NOT MODIFY !)
+F (../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Source/Templates/arm/startup_stm32l053xx.s)(0x54D36C8A)(--cpu Cortex-M0+ -g --apcs=interwork --pd "__MICROLIB SETA 1"-I E:\LuatOS-master\STM32\STM32L051C8T6(1)\04.STM32L051C8T6官方例程\STM32L0xx_Snippets_Package_V1.2.0\Projects\USART\01_Transmitter\MDK-ARM\RTE-I D:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-I D:\keil5\ARM\PACK\Keil\STM32L0xx_DFP\1.6.0\Device\Include--pd "__UVISION_VERSION SETA 514" --pd "_RTE_ SETA 1" --pd "STM32L053xx SETA 1"--list startup_stm32l053xx.lst --xref -o project\startup_stm32l053xx.o --depend project\startup_stm32l053xx.d)
+F (../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Source/Templates/system_stm32l0xx.c)(0x54D36C8A)(-c --cpu Cortex-M0+ -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I../ -I../../../../Drivers/CMSIS/Include -I../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Include --C99-I E:\LuatOS-master\STM32\STM32L051C8T6(1)\04.STM32L051C8T6官方例程\STM32L0xx_Snippets_Package_V1.2.0\Projects\USART\01_Transmitter\MDK-ARM\RTE-I D:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-I D:\keil5\ARM\PACK\Keil\STM32L0xx_DFP\1.6.0\Device\Include-D__UVISION_VERSION="514" -D_RTE_ -DSTM32L053xx -DSTM32L053xx-o project\system_stm32l0xx.o --omf_browse project\system_stm32l0xx.crf --depend project\system_stm32l0xx.d)
+I (../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l0xx.h)(0x54D36D51)
+I (../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l053xx.h)(0x54D36C8A)
+I (../../../../Drivers/CMSIS/Include/core_cm0plus.h)(0x544536D2)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (../../../../Drivers/CMSIS/Include/core_cmInstr.h)(0x544536D2)
+I (../../../../Drivers/CMSIS/Include/core_cmFunc.h)(0x544536D2)
+I (../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Include/system_stm32l0xx.h)(0x54D36C8A)
+F (../main.c)(0x6A683617)(-c --cpu Cortex-M0+ -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I../ -I../../../../Drivers/CMSIS/Include -I../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Include --C99-I E:\LuatOS-master\STM32\STM32L051C8T6(1)\04.STM32L051C8T6官方例程\STM32L0xx_Snippets_Package_V1.2.0\Projects\USART\01_Transmitter\MDK-ARM\RTE-I D:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include-I D:\keil5\ARM\PACK\Keil\STM32L0xx_DFP\1.6.0\Device\Include-D__UVISION_VERSION="514" -D_RTE_ -DSTM32L053xx -DSTM32L053xx-o project\main.o --omf_browse project\main.crf --depend project\main.d)
+I (../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l0xx.h)(0x54D36D51)
+I (../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Include/stm32l053xx.h)(0x54D36C8A)
+I (../../../../Drivers/CMSIS/Include/core_cm0plus.h)(0x544536D2)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (../../../../Drivers/CMSIS/Include/core_cmInstr.h)(0x544536D2)
+I (../../../../Drivers/CMSIS/Include/core_cmFunc.h)(0x544536D2)
+I (../../../../Drivers/CMSIS/Device/ST/STM32L0xx/Include/system_stm32l0xx.h)(0x54D36C8A)

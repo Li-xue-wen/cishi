@@ -1,0 +1,8 @@
+--cpu Cortex-M0+
+"project\startup_stm32l053xx.o"
+"project\system_stm32l0xx.o"
+"project\main.o"
+--library_type=microlib --strict --scatter "Project\Project.sct"
+--diag_suppress=L6329 --summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Project.map" -o Project\Project.axf

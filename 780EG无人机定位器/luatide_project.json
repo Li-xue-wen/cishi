@@ -1,0 +1,26 @@
+{
+	"version": "2.6",
+	"projectName": "780EG定位器",
+	"projectType": "pure",
+	"corePath": "",
+	"libPath": "",
+	"moduleModel": "",
+	"appFile": [
+		"flashled.lua",
+		"gps.lua",
+		"gps_uart.lua",
+		"hdgnss.lua",
+		"keybord.lua",
+		"luatide_project.json",
+		"main.lua",
+		"mqttfun.lua",
+		"protocols.lua",
+		"system_cfg.lua",
+		"testGnss.lua",
+	],
+	"modulePort": "",
+	"ignore": [
+		"780EG定位器.code-workspace"
+	],
+	"simulatorRun": "disable"
+}

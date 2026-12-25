@@ -1,0 +1,1 @@
+[Air8000固件下载地址](https://docs.openluat.com/air8000/luatos/firmware/)

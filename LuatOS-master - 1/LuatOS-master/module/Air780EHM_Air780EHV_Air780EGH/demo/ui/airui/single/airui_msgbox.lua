@@ -1,0 +1,29 @@
+--[[
+@module msgbox_page
+@summary 消息框组件演示
+@version 1.0
+@date 2026.01.27
+@author 江访
+@usage
+本文件演示airui.msgbox组件的用法，展示消息提示框功能。
+]]
+
+local function ui_main()
+    -- 初始化硬件
+
+
+    -- 创建消息框
+    local box = airui.msgbox({
+        title = "通知",
+        text = "2026年你会发财！",
+        buttons = { "确定" },
+        on_action = function(self, label)
+            if label == "确定" then
+                self:hide()
+            end
+        end
+    })
+
+end
+
+sys.taskInit(ui_main)
